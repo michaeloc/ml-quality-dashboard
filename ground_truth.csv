@@ -1,0 +1,6 @@
+ID_INTERACAO,SKU,TIPO_PRODUTO,MARCA,COR,VOLTAGEM,prediction_sku,prediction_product_type,prediction_marca,prediction_cor
+1001,SKU-DEMO-001,Refrigerador,MarcaA,Branco,110V,SKU-DEMO-001,Refrigerador,MarcaA,Branco
+1002,SKU-DEMO-002,Lavadora,MarcaB,Cinza,220V,SKU-DEMO-002,Lavadora,MarcaB,Cinza
+1003,SKU-DEMO-003,Fogão,MarcaC,Preto,GLP,SKU-DEMO-004,Fogão,MarcaC,Preto
+1004,SKU-DEMO-004,Televisão,MarcaA,Preto,Bivolt,SKU-DEMO-004,Televisão,MarcaA,Preto
+1005,SKU-DEMO-005,Ar Condicionado,MarcaD,Branco,220V,SKU-DEMO-005,Ar Condicionado,MarcaD,Branco
